@@ -1,7 +1,0 @@
-{
-  "name": "tinsel-lights",
-  "version": "2.4.1",
-  "description": "Make your CLI output twinkle.",
-  "main": "index.js",
-  "license": "MIT"
-}
