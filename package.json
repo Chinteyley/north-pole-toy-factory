@@ -1,0 +1,16 @@
+{
+  "name": "north-pole-toy-factory",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Toy order intake for the North Pole workshop.",
+  "main": "src/factory.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "lodash": "^4.17.20",
+    "minimist": "^1.2.5",
+    "semver": "^7.5.1",
+    "tinsel-lights": "file:vendor/tinsel-lights-2.4.1.tgz"
+  }
+}
