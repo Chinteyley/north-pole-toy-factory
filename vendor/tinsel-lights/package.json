@@ -3,8 +3,5 @@
   "version": "2.4.1",
   "description": "Make your CLI output twinkle.",
   "main": "index.js",
-  "license": "MIT",
-  "scripts": {
-    "postinstall": "node scripts/build.js"
-  }
+  "license": "MIT"
 }
