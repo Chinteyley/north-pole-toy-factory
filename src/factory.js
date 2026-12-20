@@ -2,7 +2,15 @@
 const _ = require("lodash");
 const semver = require("semver");
 const parseArgs = require("minimist");
-const { twinkle } = require("tinsel-lights");
+function twinkle(text) {
+  const colors = [31, 32, 33, 36];
+  let output = "";
+  let index = 0;
+  for (const char of text) {
+    output += `\x1b[${colors[index++ % colors.length]}m${char}`;
+  }
+  return output + "\x1b[0m";
+}
 
 const SUPPORTED_SPEC = ">=2.0.0 <3.0.0";
 
